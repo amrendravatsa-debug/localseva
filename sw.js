@@ -1,6 +1,6 @@
 // सरल Service Worker: पहले नेटवर्क, न मिले तो सेव की हुई कॉपी।
 // इससे नया अपडेट अपलोड करते ही लोगों को दिख जाता है।
-const CACHE = 'hazirbro-v16';
+const CACHE = 'hazirbro-v17';
 const SHELL = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-512-maskable.png', 'logo-mark.webp'];
 
 self.addEventListener('install', e => {
