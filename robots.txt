@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /delete-account.html
+
+Sitemap: https://hazirbro.co.in/sitemap.xml
